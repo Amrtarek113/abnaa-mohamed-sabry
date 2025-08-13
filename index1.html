@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>معرض أبناء محمد صبري</title>
+  <meta name="description" content="تشكيلة منتجات مختارة من معرض أبناء محمد صبري — اطّلع بسرعة واطلب مباشرة" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --brand:#004aad; /* لون الصفحة المطلوب */
+      --text:#ffffff;  /* الخط أبيض */
+      --card-bg:rgba(255,255,255,0.08);
+      --card-stroke:rgba(255,255,255,0.18);
+      --btn-bg:#ffffff;
+      --btn-text:#004aad;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:"Cairo", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background:var(--brand);
+      color:var(--text);
+      line-height:1.65;
+      -webkit-font-smoothing:antialiased;
+      text-rendering:optimizeLegibility;
+    }
+    .container{max-width:1100px;margin-inline:auto;padding:16px 20px 60px}
+    header{
+      display:flex;align-items:center;gap:14px;justify-content:space-between;margin:8px 0 16px
+    }
+    .brand{
+      display:flex;align-items:center;gap:12px
+    }
+    .brand img{height:56px;width:auto;object-fit:contain;filter:drop-shadow(0 2px 4px rgba(0,0,0,.2));}
+    h1{margin:0;font-size:1.6rem;letter-spacing:.2px}
+    .tagline{opacity:.9;margin-top:4px;font-size:.95rem}
+    .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;
+      padding:10px 16px;border-radius:14px;border:1px solid var(--text);
+      font-weight:700;text-decoration:none;color:var(--brand);background:var(--btn-bg);
+    }
+    .btn--ghost{background:transparent;color:var(--text)}
+
+    .grid{
+      display:grid;gap:14px;margin-top:22px;
+      grid-template-columns:repeat(1, minmax(0,1fr));
+    }
+    @media (min-width:600px){.grid{grid-template-columns:repeat(2, minmax(0,1fr));}}
+    @media (min-width:940px){.grid{grid-template-columns:repeat(3, minmax(0,1fr));}}
+
+    .card{
+      position:relative;border:1px solid var(--card-stroke);background:var(--card-bg);
+      border-radius:18px;overflow:hidden;backdrop-filter: blur(2px);
+    }
+    .thumb{aspect-ratio:1/1;background:rgba(255,255,255,0.04);display:block}
+    .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .card-body{padding:12px 12px 14px}
+    .title{font-weight:700;margin:0 0 4px;font-size:1.05rem}
+    .meta{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.95rem}
+    .price{font-weight:700}
+    .badge{border:1px solid var(--text);padding:2px 8px;border-radius:999px;font-size:.78rem;opacity:.95}
+
+    footer{opacity:.8;margin-top:34px;text-align:center;font-size:.9rem}
+    .hint{font-size:.86rem;opacity:.9;margin-top:6px}
+    /* تحسين النقر على الصور من الموبايل */
+    a, button { -webkit-tap-highlight-color: transparent; }
+
+    /* رسائل توضيحية مكان الروابط */
+    .placeholder{opacity:.9;font-size:.9rem}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <!-- ضع رابط اللوجو من GitHub هنا -->
+        <img src="https://raw.githubusercontent.com/Amrtarek113/abnaa-mohamed-sabry/08463cdc733cf87f820bd1572b5820c03bb93c6f/%D8%AA%D9%82%D8%B3%D9%8A%D8%B7%2018%20%D8%B4%D9%87%D8%B1.svg" alt="لوجو أبناء محمد صبري" loading="eager" />
+        <div>
+          <h1>معرض أبناء محمد صبري</h1>
+          <div class="tagline">أفضل العروض والمنتجات المختارة — تصفّح بسرعة واطلب مباشرة</div>
+          <div class="cta-row">
+            <!-- عدّل رقم الهاتف ورابط واتساب حسب الحاجة -->
+            <a class="btn" href="https://wa.me/201025710809"target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn--ghost" href="tel:01025710809">اتصل بنا الآن</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- شبكة المنتجات -->
+    <section class="grid" id="products">
+      <!-- بطاقة منتج 1 -->
+      <article class="card">
+        <a class="thumb" href="#" aria-label="عرض الصورة بالحجم الكامل">
+          <!-- ضع رابط صورة المنتج من GitHub هنا -->
+          <img src="https://github.com/Amrtarek113/abnaa-mohamed-sabry/blob/main/image.png?raw=true" alt="بوتجاز يونيون اير 90 مونستر 6 شعلة" loading="lazy" />
+        </a>
+        <div class="card-body">
+          <h3 class="title">بوتجاز يونيون اير 90 مونستر 6 شعلة C69SS-P2C-511-IDSF-2W-6MO-AL6</h3>
+          <div class="meta">
+            <span class="badge">متاح الآن</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- انسخ الكتلة أعلاه لمنتجات إضافية، وغير الروابط والنصوص فقط -->
+    </section>
+
+    <footer>
+      © <span id="year"></span> أبناء محمد صبري — جميع الحقوق محفوظة
+      <div class="hint">ملاحظة: لاستبدال الصور، ضع روابط صور GitHub المباشرة مكان النص <code>PUT_GITHUB_IMAGE_URL_X</code>، ولوجو المتجر مكان <code>https://github.com/Amrtarek113/abnaa-mohamed-sabry/blob/main/image.png?raw=true</code>.</div>
+    </footer>
+  </div>
+
+  <script>
+    // سنة ديناميكية في التذييل
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
